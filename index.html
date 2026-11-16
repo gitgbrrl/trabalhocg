@@ -3,38 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Biblioteca · Trabalho CG</title>
-  <meta name="description" content="Biblioteca dos trabalhos escolares: redações e sites.">
+  <title>Trabalhos · Trabalho CG</title>
+  <meta name="description" content="Redações e sites dos trabalhos escolares.">
   <link rel="stylesheet" href="/biblioteca.css">
 </head>
 <body>
-  <article class="folha">
+  <main class="pagina">
     <p class="olho">Trabalho CG</p>
-    <h1>Biblioteca</h1>
-    <p class="lead">Os trabalhos escolares, cada um no seu endereço.</p>
+    <h1>Trabalhos</h1>
+    <p class="lead">trabalhos escolares</p>
 
-    <section aria-labelledby="titulo-redacao">
-      <div class="topo-secao">
-        <h2 id="titulo-redacao">Redação</h2>
-        <a href="/redacao">Abrir a área</a>
-      </div>
-      <a class="ficha" href="/redacao/instagram">
-        <span class="marca" aria-hidden="true">PN</span>
-        <span class="texto">
+    <div class="lista">
+      <a class="card" href="/redacao/instagram">
+        <span class="card-visual" aria-hidden="true">GF</span>
+        <span class="card-corpo">
+          <span class="card-tipo">Redação</span>
           <strong>Instagram</strong>
-          <span class="assunto">Estrangeirismo no português</span>
-          <span class="resumo">Delivery, streaming e feedback já entraram na conversa. O texto pergunta o que a língua faz com essas palavras.</span>
+          <span class="card-assunto">Estrangeirismo no português</span>
+          <span class="card-resumo">Delivery, streaming e feedback já entraram na conversa. O texto pergunta o que a língua faz com essas palavras.</span>
+          <span class="card-caminho">/redacao/instagram</span>
         </span>
-        <span class="caminho" aria-hidden="true">/redacao/instagram</span>
       </a>
-    </section>
 
-    <section aria-labelledby="titulo-sites">
-      <div class="topo-secao">
-        <h2 id="titulo-sites">Sites</h2>
-      </div>
-      <p class="espera">Os outros sites do trabalho entram nesta estante.</p>
-    </section>
-  </article>
+      <a class="card" href="/redacao">
+        <span class="card-visual vazio" aria-hidden="true">Aa</span>
+        <span class="card-corpo">
+          <span class="card-tipo">Área</span>
+          <strong>Redação</strong>
+          <span class="card-assunto">Todas as redações</span>
+          <span class="card-resumo">As redações desta pasta.</span>
+          <span class="card-caminho">/redacao</span>
+        </span>
+      </a>
+
+      <article class="card">
+        <span class="card-visual vazio" aria-hidden="true">Sites</span>
+        <span class="card-corpo">
+          <span class="card-tipo">Sites</span>
+          <strong>Próximos trabalhos</strong>
+          <span class="card-resumo">Os outros sites do trabalho entram aqui.</span>
+        </span>
+      </article>
+    </div>
+  </main>
 </body>
 </html>
